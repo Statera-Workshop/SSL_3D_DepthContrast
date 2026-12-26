@@ -1,0 +1,17 @@
+{
+ "name": "pt4s_depthcontrast",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the random-weight reference",
+ "metric": "linear probe point mIoU (background, vehicle, pedestrian, cyclist)",
+ "value": 0.2531,
+ "chance": 0.2745,
+ "first10_loss": 5.16139,
+ "last10_loss": 2.96621,
+ "gpu_h": 0.494,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 11:38",
+ "notes": "DepthContrast (Zhang et al. 2021): instance discrimination of whole scans, momentum encoder 0.999, queue 8192, tau 0.1. Workshop: voxel branch only (paper: also a point branch and cross terms); class IoU [0.931, 0.068, 0.014, 0.0]; 12000 steps, batch 8, 3000 scans; peak VRAM 4.7 GiB; seed 777"
+}
